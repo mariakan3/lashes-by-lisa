@@ -7,23 +7,24 @@
   <meta name="description" content="Qualified Lash Artist & Waxing Specialist in Nottingham (NG2 4QP). Classic, Hybrid, Russian & Volume Lashes, Brow Lamination & Waxing." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #120e10;
-      --card: #1d1619;
-      --card-highlight: #2a1f24;
-      --accent: #f0b6c6;
-      --gold: #e8c78a;
-      --text: #fcf7f8;
-      --muted: #bfa9b0;
-      --border: rgba(240, 182, 198, 0.24);
+      --bg: #141010;
+      --bg-glow: #3b262a;
+      --card: #1f1919;
+      --card-highlight: #2c2224;
+      --blush: #f3c4cf;
+      --blush-deep: #d995a6;
+      --cream: #fcf8f6;
+      --muted: #cab7bb;
+      --border: rgba(243, 196, 207, 0.25);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background: radial-gradient(circle at top, #36212b 0%, var(--bg) 56%);
-      color: var(--text);
+      background: radial-gradient(circle at top, var(--bg-glow) 0%, var(--bg) 58%);
+      color: var(--cream);
       min-height: 100vh;
       display: flex;
       justify-content: center;
@@ -33,114 +34,123 @@
     .header { text-align: center; padding: 6px 0 20px; }
     .top-pill {
       display: inline-block;
-      background: rgba(240, 182, 198, 0.14);
-      border: 1px solid rgba(240, 182, 198, 0.35);
-      color: var(--accent);
+      background: rgba(243, 196, 207, 0.14);
+      border: 1px solid rgba(243, 196, 207, 0.42);
+      color: var(--blush);
       font-size: 11px;
       font-weight: 600;
-      padding: 5px 12px;
+      padding: 5px 14px;
       border-radius: 999px;
-      letter-spacing: 0.7px;
+      letter-spacing: 0.6px;
       margin-bottom: 14px;
     }
     .avatar-ring {
       width: 78px; height: 78px; margin: 0 auto 12px;
       border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), var(--gold));
+      background: linear-gradient(135deg, #fce2e8, var(--blush-deep));
       padding: 2.5px;
       box-shadow: 0 10px 26px rgba(0,0,0,0.45);
     }
     .avatar-inner {
       width: 100%; height: 100%; border-radius: 50%;
-      background: #1a1316;
+      background: #1b1415;
       display: flex; align-items: center; justify-content: center;
       font-family: 'Cormorant Garamond', serif;
-      font-size: 28px; font-weight: 700; color: var(--accent);
+      font-size: 28px; font-weight: 700; color: var(--blush);
     }
     h1 {
-      font-family: 'Cormorant Garamond', serif; font-size: 32px;
-      color: var(--text); margin-bottom: 3px; letter-spacing: 0.4px;
+      font-family: 'Alex Brush', cursive;
+      font-size: 46px;
+      font-weight: 400;
+      color: var(--blush);
+      line-height: 1.05;
+      margin-bottom: 4px;
     }
-    .subtitle { font-size: 13px; color: var(--muted); line-height: 1.5; max-width: 340px; margin: 0 auto; }
+    .subtitle {
+      font-size: 13px; color: var(--cream); opacity: 0.88;
+      line-height: 1.5; max-width: 340px; margin: 0 auto;
+    }
     .location-tag {
-      margin-top: 8px; font-size: 12px; color: var(--gold); font-weight: 600;
+      margin-top: 8px; font-size: 12px; color: var(--blush); font-weight: 600;
     }
     .quick-actions {
       display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 20px 0 22px;
     }
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 13px 14px; border-radius: 12px; font-weight: 600; font-size: 14px;
+      padding: 13px 14px; border-radius: 999px; font-weight: 600; font-size: 14px;
       text-decoration: none; cursor: pointer; border: none; transition: 0.2s;
       font-family: inherit;
     }
     .btn-primary {
-      background: linear-gradient(135deg, #f0b6c6, #d48ea2);
-      color: #191014; box-shadow: 0 6px 20px rgba(240, 182, 198, 0.22);
+      background: linear-gradient(135deg, #f8d6de, #e09eb0);
+      color: #211518;
+      box-shadow: 0 6px 20px rgba(243, 196, 207, 0.24);
     }
     .btn-outline {
-      background: var(--card); color: var(--text); border: 1px solid var(--border);
+      background: var(--card); color: var(--cream); border: 1px solid var(--border);
     }
     .section-title {
       font-size: 11.5px; text-transform: uppercase; letter-spacing: 1.3px;
-      color: var(--gold); margin: 22px 0 12px; font-weight: 700;
+      color: var(--blush); margin: 22px 0 12px; font-weight: 700;
       display: flex; align-items: center; justify-content: space-between;
     }
     .offer-card {
-      background: linear-gradient(145deg, #271c22 0%, #171215 100%);
-      border: 1px solid var(--accent);
-      border-radius: 16px; padding: 15px 16px; margin-bottom: 11px;
+      background: linear-gradient(145deg, #2a1f21 0%, #191414 100%);
+      border: 1px solid var(--border);
+      border-radius: 18px; padding: 15px 16px; margin-bottom: 11px;
       position: relative; cursor: pointer; transition: 0.2s;
     }
     .offer-card.selected {
-      box-shadow: 0 0 0 2px var(--accent), 0 12px 24px rgba(0,0,0,0.45);
+      border-color: var(--blush);
+      box-shadow: 0 0 0 1.5px var(--blush), 0 12px 24px rgba(0,0,0,0.42);
     }
     .offer-badge {
       position: absolute; top: -10px; right: 14px;
-      background: var(--gold); color: #191014;
-      font-size: 10px; font-weight: 700; padding: 3px 9px; border-radius: 999px;
+      background: var(--blush); color: #211518;
+      font-size: 10px; font-weight: 700; padding: 3px 10px; border-radius: 999px;
       letter-spacing: 0.4px;
     }
     .offer-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-    .offer-top h3 { font-size: 15.5px; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+    .offer-top h3 { font-size: 15.5px; font-weight: 700; color: var(--cream); margin-bottom: 3px; }
     .offer-desc { font-size: 12.5px; color: var(--muted); line-height: 1.4; }
-    .price { font-size: 17px; font-weight: 700; color: var(--gold); flex-shrink: 0; }
+    .price { font-size: 17px; font-weight: 700; color: var(--blush); flex-shrink: 0; }
     .service-card {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: 14px; padding: 14px 16px; margin-bottom: 10px;
+      border-radius: 16px; padding: 14px 16px; margin-bottom: 10px;
       display: flex; justify-content: space-between; align-items: center;
       cursor: pointer; transition: 0.2s;
     }
-    .service-card.selected { border-color: var(--accent); background: var(--card-highlight); }
-    .service-info h3 { font-size: 14.5px; font-weight: 600; margin-bottom: 3px; }
+    .service-card.selected { border-color: var(--blush); background: var(--card-highlight); }
+    .service-info h3 { font-size: 14.5px; font-weight: 600; margin-bottom: 3px; color: var(--cream); }
     .service-info p { font-size: 12px; color: var(--muted); }
     .booking-box {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: 16px; padding: 18px; margin-top: 22px;
+      border-radius: 18px; padding: 18px; margin-top: 22px;
     }
     .field { margin-bottom: 12px; }
     label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 5px; }
     input, select {
-      width: 100%; padding: 11px 12px; border-radius: 10px;
-      background: #120e10; border: 1px solid var(--border);
-      color: var(--text); font-size: 14px; font-family: inherit;
+      width: 100%; padding: 11px 12px; border-radius: 12px;
+      background: #141010; border: 1px solid var(--border);
+      color: var(--cream); font-size: 14px; font-family: inherit;
     }
     select {
       appearance: none; -webkit-appearance: none;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23f0b6c6' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23f3c4cf' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
       background-repeat: no-repeat;
       background-position: right 12px center;
       padding-right: 36px;
       cursor: pointer;
     }
-    input:focus, select:focus { outline: none; border-color: var(--accent); }
+    input:focus, select:focus { outline: none; border-color: var(--blush); }
     .footer { text-align: center; margin-top: 26px; font-size: 12px; color: var(--muted); line-height: 1.6; }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="header">
-      <div class="top-pill">QUALIFIED LASH &amp; WAXING ARTIST</div>
+      <div class="top-pill">♡ QUALIFIED LASH &amp; WAXING ARTIST</div>
       <div class="avatar-ring">
         <div class="avatar-inner">LL</div>
       </div>
@@ -239,7 +249,7 @@
         <input type="text" id="clientTime" placeholder="e.g. Friday afternoon around 2:00 PM" />
       </div>
       <button class="btn btn-primary" style="width:100%;" onclick="sendBooking()">
-        Send Booking Request
+        Send Booking Request ♡
       </button>
     </div>
 
